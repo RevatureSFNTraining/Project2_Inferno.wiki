@@ -68,6 +68,66 @@
 
 
 ### Achay
+- **Where you're at:**
+  - working on P2
+
+- **Roadblocks:**
+  - don't understand package development
+
+- **Going forward:**
+  - work on P2
+  - go through package development trailhead
+
+
+### Adrian
+- **Where you're at:**
+  - Planning out P2
+  - Working on relevant Trailheads
+
+- **Roadblocks:**
+  - Package Development
+
+- **Going forward:**
+  - Research package based development to continue with P2
+
+
+### Clifford
+- **Where you're at:**
+  - Studying Package Development
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - P2 Creation of base package
+
+
+### Israel
+- **Where you're at**:
+   - Studying week 8 material. Worked on P2.
+
+- **Roadblocks**:
+   - Package import issues.
+
+- **Going Forward**:
+     - Study week 8 material and work on P2.
+
+
+### Jeffrey
+- **Where you're at:**
+  - Working on P2
+
+- **Roadblocks:**
+  - Have to review package development before doing actual work
+
+- **Going forward:**
+  - Work on P2 with team
+
+
+# January 26th, 2022
+
+
+### Achay
 
 
 
