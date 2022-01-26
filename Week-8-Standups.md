@@ -129,6 +129,71 @@
 
 ### Achay
 
+- **Where you're at:
+   - working on P2
+   - reviewing WK 8 material
+
+- **Roadblocks:
+   - still don't understand how to use Salesforce DX for package development
+
+- **Going Forward:
+   - study WK 8 material
+   - research how to use Salesforce DX for P2
+   - continue working on P2
+
+### Adrian
+
+- **Where you're at:**
+  - Work on P2
+  - Learning about package development
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Review VisualForce topics
+  - Continue working on P2
+
+### Clifford
+
+- **Where you're at:**
+  - Working on Package Development for P2
+
+- **Roadblocks:**
+  - Ensuring that packages can be created and installed
+
+- **Going forward:**
+  - Create P2 Base Package
+  - Compile and Assign required coding
+
+### Israel
+
+-Where you're at:
+   - Studying week 8 material. Worked on P2.
+
+-Roadblocks:
+   - having problems creating the package to install to a new org.
+
+-**Going Forward:
+     - Study week 8 material and work on P2.
+
+### Jeffrey
+
+- **Where you're at:**
+  - Working on P2
+  - Helping team with package development
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Work on P2 with team
+
+# January 27th, 2022
+
+
+### Achay
+
 
 
 ### Adrian
