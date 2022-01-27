@@ -189,7 +189,73 @@
 - **Going forward:**
   - Work on P2 with team
 
+
 # January 27th, 2022
+
+
+### Achay
+
+- **Where you're at:
+   - working on P2 trigger
+   - reviewing WK 8 material
+
+- **Roadblocks:
+   - none
+
+- **Going Forward:
+   - study WK 8 material
+   - continue working on P2
+
+### Adrian
+
+- **Where you're at:
+   - Successfully pushed customizations to scratch org
+   - Review VisualForce
+
+- **Roadblocks:
+   - none
+
+- **Going Forward:
+   - Begin work on Account Trigger
+   - Study for PD1
+
+### Clifford
+
+- **Where you're at:**
+  - Base Package installed in Scratch Org
+  - P2 Apex Trigger Programming
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Apex Trigger Testing
+  - LWC Planning and Assignment
+
+### Israel
+
+-Where you're at:
+   - Studying week 8 material. Installed package to scratch org. Updated P2 data model documentation. Creating data for Apex code.
+
+-Roadblocks:
+   - None.
+
+-**Going Forward:
+     - Study week 8 material and work on P2.
+
+### Jeffrey
+
+- **Where you're at:**
+  - Writing trigger for P2
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Work on P2 with team
+
+
+# January 28th, 2022
 
 
 ### Achay
