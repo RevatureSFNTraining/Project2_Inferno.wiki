@@ -260,18 +260,63 @@
 
 ### Achay
 
+- **Where you're at:
+   - working on P2 Apex code
+   - reviewing WK 8 material
 
+- **Roadblocks:
+   - none
+
+- **Going Forward:
+   - study WK 8 material
+   - continue working on P2 apex code
+   - write test for trigger and apex code
+   - begin making components for browse page
 
 ### Adrian
 
+- **Where you're at:**
+  - One trigger almost finished
+  - Writing tests for trigger
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Create LWC / Aura components
+  - Study for PD1
 
 ### Clifford
 
+- **Where you're at:**
+  - Majority of Apex Code written
+  - Working through Apex Testing
 
+- **Roadblocks:**
+  - Trouble pushing Apex to Scratch Org
+
+- **Going forward:**
+  - LWC Creation
+  - Aura Component Creation
 
 ### Israel
 
+-Where you're at:
+   - Studying week 8 material. Updated P2 data documentation.  Worked on Apex code.
 
+-Roadblocks:
+   - Apex class not working, unable to resolve issue.
+
+-**Going Forward:
+     - Study week 8 material and work on P2.
 
 ### Jeffrey
+
+- **Where you're at:**
+  - Writing trigger/helper/test for P2
+
+- **Roadblocks:**
+  - VSCode not recognizing test class as a test class
+
+- **Going forward:**
+  - Work on P2 with team, make lightning/aura component
