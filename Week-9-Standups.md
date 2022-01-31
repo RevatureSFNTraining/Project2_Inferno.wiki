@@ -1,8 +1,15 @@
 # January 31, 2022
 
 ### Achay
+- **Where you're at:**
+  - trigger testing 
 
+- **Roadblocks:**
+  - None
 
+- **Going forward:**
+  - finish trigger testing
+  - make search bar lwc
 
 ### Adrian
 -Where you're at:
@@ -15,7 +22,6 @@
 -Going Forward:
    - Work on P2
    - Study for PD1
-
 
 ### Clifford
 - **Where you're at:**
