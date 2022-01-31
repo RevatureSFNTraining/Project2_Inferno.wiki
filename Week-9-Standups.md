@@ -20,7 +20,7 @@
    - None
 
 -**Going Forward:
-     - Complete P2
+   - Complete P2
 
 ### Jeffrey
 
