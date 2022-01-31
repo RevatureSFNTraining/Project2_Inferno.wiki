@@ -5,12 +5,29 @@
 
 
 ### Adrian
+-Where you're at:
+   - Continue working on project 2 
+   - Trigger + Testing done, finishing up lwc
 
+-Roadblocks:
+   - None
+
+-Going Forward:
+   - Work on P2
+   - Study for PD1
 
 
 ### Clifford
+- **Where you're at:**
+  - Create LWC for Movie Container
+  - Reviewing Last week's material
 
+- **Roadblocks:**
+  - Still unable to push apex
 
+- **Going forward:**
+  - LWC Completion
+  - Aura Component Creation
 
 ### Israel
 -Where you're at:
@@ -23,6 +40,15 @@
    - Complete P2
 
 ### Jeffrey
+- **Where you're at:**
+  - Wrap up trigger testing, make LWC for sign in/sign up page
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Work on P2 with team, make lightning/aura component
+
 
 # February 1, 2022
 
