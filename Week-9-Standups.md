@@ -19,7 +19,7 @@
 -Roadblocks:
    - None
 
--**Going Forward:
+-Going Forward:
    - Complete P2
 
 ### Jeffrey
