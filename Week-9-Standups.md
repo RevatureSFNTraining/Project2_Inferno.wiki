@@ -59,6 +59,105 @@
 # February 1, 2022
 
 ### Achay
+- **Where you're at:**
+  - developing LWC and Aura components
+
+- **Roadblocks:**
+  - some technical issues set me back a little
+
+- **Going forward:**
+  - finish LWC and Aura components
+  - test Apex code
+
+### Adrian
+- **Where you're at:**
+  - Work on LWC and Aura component
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Finish P2
+  - Study for PD1
+
+### Clifford
+- **Where you're at:**
+  - Reviewing for QC
+  - Finishing out Aura and LWC components
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Component Completion
+  - Test Verification
+  - Content Review and PD1 Study
+
+### Israel
+-Where you're at:
+   - Studying week 8 material. Working on Aura.
+
+-Roadblocks:
+   - Unable to push project files to GitHub using CLI.
+
+-Going Forward:
+   - Complete P2
+
+### Jeffrey
+- **Where you're at:**
+  - Develop LWC and Aura component
+
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Finish P2
+
+
+# February 2, 2022
+
+### Achay
+
+
+
+### Adrian
+
+
+
+### Clifford
+
+
+
+### Israel
+
+
+
+### Jeffrey
+
+# February 3, 2022
+
+### Achay
+
+
+
+### Adrian
+
+
+
+### Clifford
+
+
+
+### Israel
+
+
+
+### Jeffrey
+
+
+# February 4, 2022
+
+### Achay
 
 
 
