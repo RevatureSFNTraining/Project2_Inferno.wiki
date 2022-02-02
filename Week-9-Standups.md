@@ -117,22 +117,52 @@
 # February 2, 2022
 
 ### Achay
-
-
+N/A
 
 ### Adrian
+- **Where you're at:**
+  - Finished Lightning Component
+  - Start aura components for help page + sign in / sign up page
 
+- **Roadblocks:**
+  - Time Management
 
+- **Going forward:**
+  - Finish P2
+  - Plan out presentation with team
+  - Study for PD1
 
 ### Clifford
+- **Where you're at:**
+  - Finishing out Aura and LWC components
 
+- **Roadblocks:**
+  - Redistributed workload
 
+- **Going forward:**
+  - Component Completion
+  - Package Completion and Merging
 
 ### Israel
+-Where you're at:
+   - Working on P2 LWC and Aura.
 
+-Roadblocks:
+   - Problems with styling especially for lightning components.
 
+-Going Forward:
+   - Complete P2
 
 ### Jeffrey
+- **Where you're at:**
+  - Develop LWC and Aura component
+
+- **Roadblocks:**
+  - Timing might be a bit close
+
+- **Going forward:**
+  - Finish P2
+
 
 # February 3, 2022
 
