@@ -167,22 +167,51 @@ N/A
 # February 3, 2022
 
 ### Achay
-
-
+N/A
 
 ### Adrian
+- **Where you're at:**
+  - Last minute fixes
+  - Work on presentation
 
+- **Roadblocks:**
+  - Creating package versions and merging branches
 
+- **Going forward:**
+  - Finish P2
+  - Study for PD1
 
 ### Clifford
+- **Where you're at:**
+  - Styling alterations
+  - P2 PowerPoint
 
+- **Roadblocks:**
+  - Package Merge
 
+- **Going forward:**
+  - P2 Completion
+  - PD1/Content Study
 
 ### Israel
+-Where you're at:
+   - Working on P2 and presentation.
 
+-Roadblocks:
+   - Problems with demonstration.
 
+-Going Forward:
+   - Complete P2
 
 ### Jeffrey
+- **Where you're at:**
+  - Put together slideshow, present project 2
+
+- **Roadblocks:**
+  - Timing might be a bit close
+
+- **Going forward:**
+  - Present P2, then study for ADM
 
 
 # February 4, 2022
