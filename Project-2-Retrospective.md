@@ -1,4 +1,4 @@
-Accomplishments
+```Accomplishments
 -Business idea of a streaming service well developed.
 -Excellent communication on planning and business requirements.
 -Apex testing surpassed 75%.
@@ -19,5 +19,5 @@ Improvements
 -More discussion in implementation and connecting Aura components.
 -Less discussion on unnecessary topics not relevant to the project like security and profiles.
 -More discussion on consistency on naming components, events, and etc.
--Having more source control and regulation. For example: having separate individual branches for different changes.
+-Having more source control and regulation. For example: having separate individual branches for different changes.```
  
