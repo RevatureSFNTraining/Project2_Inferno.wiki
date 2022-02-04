@@ -252,4 +252,12 @@ N/A
    - Pass PD1.
 
 ### Jeffrey
-N/A
+- **Where you're at:**
+  - Get caught up on project 3, study for ADM
+
+- **Roadblocks:**
+  - Missed most of first P3 meeting due to doctor's appointment
+
+- **Going forward:**
+  - Study for ADM
+  -  Understand P3 requirements
