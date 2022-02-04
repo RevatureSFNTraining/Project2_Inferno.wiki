@@ -225,11 +225,23 @@ N/A
 
 
 ### Clifford
+- **Where you're at:**
+  - Studying Content / for PD1 retake
 
+- **Roadblocks:**
+  - None
 
+- **Going forward:**
+  - P3 Assignment
 
 ### Israel
+-Where you're at:
+   - Completed P2. Studying PD1.
 
+-Roadblocks:
+   - None
 
+-Going Forward:
+   - Pass PD1.
 
 ### Jeffrey
