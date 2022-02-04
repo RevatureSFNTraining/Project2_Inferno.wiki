@@ -220,7 +220,16 @@ N/A
 N/A
 
 ### Adrian
+- **Where you're at:**
+  - Review all content for quiz / QC nect week
+  - Study for PD1
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study for PD1 retake next week
+  - Recieve Project 3 requirements
 
 ### Clifford
 - **Where you're at:**
